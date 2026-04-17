@@ -1,0 +1,45 @@
+const { DataTypes } = require('sequelize');
+const sequelize = require('../config/sequelize');
+
+const Claim = sequelize.define('Claim', {
+  CLAIM_ID:                  { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
+  CASE_ID:                   { type: DataTypes.INTEGER, allowNull: true },
+  POLICY_ID:                 { type: DataTypes.STRING, allowNull: true },
+  CLAIM_NUMBER:              { type: DataTypes.STRING(50), allowNull: true },
+  STATUS:                    { type: DataTypes.STRING(50), allowNull: true },
+  ROLE:                      { type: DataTypes.STRING(50), allowNull: true },
+  ASSIGNED_TO:               { type: DataTypes.STRING(255), allowNull: true },
+  ASSESSMENT_USERNAME:       { type: DataTypes.STRING(100), allowNull: true },
+  APPROVER_USERNAME:         { type: DataTypes.STRING(100), allowNull: true },
+  ASSESSMENT_USERID:         { type: DataTypes.STRING(50), allowNull: true },
+  APPROVER_USERID:           { type: DataTypes.STRING(50), allowNull: true },
+  CLAIM_TYPE:                { type: DataTypes.STRING(50), allowNull: true },
+  CLAIM_STATUS:              { type: DataTypes.STRING(50), allowNull: true },
+  POLICY_STATUS:             { type: DataTypes.STRING(10), allowNull: true },
+  INITIATION_DATE:           { type: DataTypes.DATE, allowNull: true },
+  DATE_OF_DEATH:             { type: DataTypes.DATE, allowNull: true },
+  DATE_OF_DISABILITY:        { type: DataTypes.DATE, allowNull: true },
+  DATE_OF_ACCIDENT:          { type: DataTypes.DATE, allowNull: true },
+  DECLARED_BY_DOCTOR:        { type: DataTypes.STRING(255), allowNull: true },
+  FIR_PM_RECEIVED:           { type: DataTypes.STRING(255), allowNull: true },
+  SOURCE:                    { type: DataTypes.STRING(50), allowNull: true },
+  PLACE_OF_CLAIM:            { type: DataTypes.STRING(100), allowNull: true },
+  CREATED_AT:                { type: DataTypes.DATE, allowNull: true },
+  CREATED_BY:                { type: DataTypes.STRING(100), allowNull: true },
+  MODIFIED_AT:               { type: DataTypes.DATE, allowNull: true },
+  MODIFIED_BY:               { type: DataTypes.STRING(100), allowNull: true },
+  DEATHFLAG:                 { type: DataTypes.BOOLEAN, allowNull: true },
+  EARLY_CLAIM:               { type: DataTypes.BOOLEAN, allowNull: true },
+  ADBR_FLAG:                 { type: DataTypes.BOOLEAN, allowNull: true },
+  IIB_ENQUIRY_CHECK:         { type: DataTypes.BOOLEAN, allowNull: true },
+  DMS_FLAG:                  { type: DataTypes.BOOLEAN, allowNull: true },
+  COVID_DIAGNOSIS_DATE:      { type: DataTypes.DATE, allowNull: true },
+  PARTIALPAYOUT_DECISION:    { type: DataTypes.STRING(100), allowNull: true },
+  PORTFOLIO:                 { type: DataTypes.STRING(50), allowNull: true },
+  BRANCH_CODE:               { type: DataTypes.STRING(50), allowNull: true },
+}, {
+  tableName: 'claims',
+  timestamps: false,
+});
+
+module.exports = Claim;

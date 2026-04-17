@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/c/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/config\")",
+      "Bash(mkdir -p \"/c/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/util\")",
+      "Bash(mkdir -p \"/c/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/logs\")",
+      "Bash(mkdir -p \"C:/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/middleware\")",
+      "Bash(mkdir -p \"C:/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/services\")",
+      "Bash(mkdir -p \"C:/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/dataAccess\")",
+      "Bash(mkdir -p \"C:/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/models\")",
+      "Bash(mkdir -p \"C:/Users/darkhorse/Desktop/CLAUDE_LIFE_CLAIM/life_claim_backend/src/routes\")",
+      "Bash(curl:*)",
+      "Bash(mysql:*)",
+      "Bash(node:*)"
+    ]
+  }
+}
